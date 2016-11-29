@@ -1,6 +1,5 @@
 Welcome to the DemoGrapher wiki!
 
-# DemoGrapher
 DemoGrapher helps in efficiently visualizing students data segregated by demographics. The information can be refined by numerous powerful filters based on criteria like Student Gender, Ethnicity, Academic Year, Academic Level, College, Department, Major, etc.
 
 #### Technology Stack
